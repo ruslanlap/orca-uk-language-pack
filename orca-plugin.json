@@ -5,7 +5,7 @@
   "id": "ukrainian",
   "name": "Українська (Ukrainian)",
   "version": "0.1.0",
-  "description": "Ukrainian interface translation for Orca desktop. Community pack; untranslated strings fall back to English.",
+  "description": "Український переклад інтерфейсу Orca для комп’ютерів. Неперекладені рядки відображаються англійською.",
   "author": {
     "name": "ruslanlap",
     "url": "https://github.com/ruslanlap"
