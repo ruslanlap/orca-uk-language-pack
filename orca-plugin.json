@@ -1,0 +1,27 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "ukrainian",
+  "name": "Українська (Ukrainian)",
+  "version": "0.1.0",
+  "description": "Ukrainian interface translation for Orca desktop. Community pack; untranslated strings fall back to English.",
+  "author": {
+    "name": "ruslanlap",
+    "url": "https://github.com/ruslanlap"
+  },
+  "repository": "https://github.com/ruslanlap/orca-uk-language-pack",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "languagePacks": [
+      {
+        "locale": "uk",
+        "path": "locales/uk.json",
+        "displayName": "Українська"
+      }
+    ]
+  }
+}
